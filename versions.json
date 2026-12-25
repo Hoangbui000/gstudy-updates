@@ -1,5 +1,21 @@
 [
   {
+    "version": "1.5.1",
+    "buildNumber": 8,
+    "releaseTarget": "both",
+    "releaseDate": "2026-12-25",
+    "title": "Đăng ký và xác minh email dễ hơn",
+    "releaseNotes": [
+      "GStudy tự kiểm tra khi bạn quay lại từ email và làm mới phiên để đồng bộ, tải bản cập nhật.",
+      "Nếu chưa nhận được thư, bạn có thể gửi lại mà không cần tạo tài khoản mới.",
+      "Giữ địa chỉ email khi chuyển giữa đăng nhập, đăng ký và quên mật khẩu."
+    ],
+    "apkFileName": "GStudy-v1.5.1.apk",
+    "downloadUrl": "https://gstudy-online.web.app/updates/",
+    "bytes": 6463635,
+    "sha256": "f110b986d36f9b8ca750a00a07a04759e92732569a82649eb817b532a62fdcb4"
+  },
+  {
     "version": "1.5.0",
     "buildNumber": 7,
     "releaseTarget": "both",
@@ -11,9 +27,7 @@
       "Các công cụ học tập, hồ sơ và trang tải dùng chung phong cách mới trên Android và web."
     ],
     "apkFileName": "GStudy-v1.5.0.apk",
-    "downloadUrl": "https://gstudy-online.web.app/updates/",
-    "bytes": 6469291,
-    "sha256": "84633d21b1c5e841b3c236b0a9f52ece6c700ff400ff1724beba3cbd030e8b4a"
+    "downloadUrl": "https://gstudy-online.web.app/updates/"
   },
   {
     "version": "1.4.0",
