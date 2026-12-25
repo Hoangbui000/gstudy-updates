@@ -1,5 +1,21 @@
 [
   {
+    "version": "1.7.0",
+    "buildNumber": 11,
+    "releaseTarget": "both",
+    "releaseDate": "2026-12-26",
+    "title": "Ôn tập theo tài liệu và AI cục bộ",
+    "releaseNotes": [
+      "Chọn độ dài tóm tắt, xem theo chương hoặc đặt câu hỏi kèm trích dẫn.",
+      "Tùy chỉnh số câu và độ khó, đối chiếu bài tự luận và phóng to sơ đồ tư duy.",
+      "Tùy chọn tải AI thử nghiệm để tóm tắt và hỏi đáp trên thiết bị. Gói AI khoảng 502 MB, có thể xóa riêng."
+    ],
+    "apkFileName": "GStudy-v1.7.0.apk",
+    "downloadUrl": "https://gstudy-online.web.app/updates/",
+    "bytes": 7618203,
+    "sha256": "97164880dbc5b89d3326defa2da775e071470a84c3d1be1019283bf1173646e5"
+  },
+  {
     "version": "1.6.0",
     "buildNumber": 10,
     "releaseTarget": "both",
@@ -11,9 +27,7 @@
       "Theo dõi kết nối và số tài liệu đang chờ đồng bộ ngay dưới thanh điều hướng."
     ],
     "apkFileName": "GStudy-v1.6.0.apk",
-    "downloadUrl": "https://gstudy-online.web.app/updates/",
-    "bytes": 7567601,
-    "sha256": "0fafcccaaa25f11719b194ca065f4c8a9e3662ab75b8c88edf184c7a0538994f"
+    "downloadUrl": "https://gstudy-online.web.app/updates/"
   },
   {
     "version": "1.5.2",
