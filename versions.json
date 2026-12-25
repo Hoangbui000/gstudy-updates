@@ -1,0 +1,80 @@
+[
+  {
+    "version": "1.4.0",
+    "buildNumber": 6,
+    "releaseTarget": "both",
+    "releaseDate": "2026-12-25",
+    "title": "Cập nhật ngay trong GStudy",
+    "releaseNotes": [
+      "Chạm biểu tượng cập nhật trên thanh trên cùng để xem phiên bản và kiểm tra bản mới.",
+      "Tự động báo bản mới theo chu kỳ 1, 3 hoặc 7 ngày khi dùng ứng dụng.",
+      "Tải ngay trong ứng dụng Android, theo dõi tiến độ và xác nhận cài đặt sau khi GStudy kiểm tra tệp."
+    ],
+    "apkFileName": "GStudy-v1.4.0.apk",
+    "downloadUrl": "https://gstudy-online.web.app/updates/",
+    "bytes": 3837984,
+    "sha256": "fb5381f60f3ad1fc9c39180bac6c4d68f72a41d1589b486eda5a7b5c34ca9185"
+  },
+  {
+    "version": "1.3.1",
+    "buildNumber": 5,
+    "releaseTarget": "both",
+    "releaseDate": "2026-12-25",
+    "title": "Tải và cập nhật GStudy dễ dàng hơn",
+    "releaseNotes": [
+      "Tải APK ngay trên trang cập nhật bằng tài khoản GStudy đã xác minh.",
+      "Mở trang tải từ hồ sơ trên Android và web, kể cả khi đang dùng bản mới nhất.",
+      "Xem hướng dẫn cài đặt và lịch sử thay đổi của từng phiên bản."
+    ],
+    "apkFileName": "GStudy-v1.3.1.apk",
+    "downloadUrl": "https://gstudy-online.web.app/updates/"
+  },
+  {
+    "version": "1.3.0",
+    "buildNumber": 4,
+    "releaseTarget": "both",
+    "releaseDate": "2026-12-25",
+    "title": "Đồng bộ tệp gốc",
+    "releaseNotes": [
+      "Lưu cả tệp PDF, DOCX và TXT khi nhập tài liệu vào tài khoản đã xác minh.",
+      "Mở mục Nguồn trong bài học để mở hoặc tải lại tệp gốc trên Android và web.",
+      "Bài đã tạo bằng phiên bản cũ cần được nhập lại để có bản gốc."
+    ],
+    "apkFileName": "GStudy-v1.3.0.apk"
+  },
+  {
+    "version": "1.2.0",
+    "buildNumber": 3,
+    "releaseTarget": "both",
+    "releaseDate": "2026-12-25",
+    "title": "Đồng bộ thư viện giữa Android và web",
+    "releaseNotes": [
+      "Đăng ký bằng email, xác minh địa chỉ và đặt lại mật khẩu qua Firebase.",
+      "Đồng bộ nội dung tài liệu, dấu trang và bài tự luận qua Internet.",
+      "Dùng Android độc lập với máy tính. Thư viện khách vẫn ở trên thiết bị."
+    ],
+    "apkFileName": "GStudy-v1.2.0.apk"
+  },
+  {
+    "version": "1.1.0",
+    "buildNumber": 2,
+    "releaseTarget": "both",
+    "releaseDate": "2026-12-25",
+    "title": "Tài khoản và cập nhật riêng của GStudy",
+    "releaseNotes": [
+      "Đăng nhập bằng tên hoặc email trên máy tính và Android.",
+      "Tách thư viện từng người học, giữ nguyên tài liệu khách.",
+      "Kiểm tra phiên bản và tải bản Android từ máy tính đã kết nối."
+    ],
+    "apkFileName": "GStudy-debug.apk"
+  },
+  {
+    "version": "1.0",
+    "buildNumber": 1,
+    "releaseTarget": "both",
+    "title": "Học từ tài liệu trên thiết bị",
+    "releaseNotes": [
+      "Tóm tắt, làm bài, xem sơ đồ tư duy và lật thẻ ghi nhớ."
+    ]
+  }
+]
