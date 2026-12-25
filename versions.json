@@ -1,5 +1,21 @@
 [
   {
+    "version": "1.6.0",
+    "buildNumber": 10,
+    "releaseTarget": "both",
+    "releaseDate": "2026-12-26",
+    "title": "Đăng nhập Google và cá nhân hóa GStudy",
+    "releaseNotes": [
+      "Tiếp tục với Google hoặc dùng tài khoản email như trước.",
+      "Chạm ảnh đại diện để đổi tên, ảnh, mật khẩu và chọn giao diện sáng, tối hoặc theo hệ thống.",
+      "Theo dõi kết nối và số tài liệu đang chờ đồng bộ ngay dưới thanh điều hướng."
+    ],
+    "apkFileName": "GStudy-v1.6.0.apk",
+    "downloadUrl": "https://gstudy-online.web.app/updates/",
+    "bytes": 7567601,
+    "sha256": "0fafcccaaa25f11719b194ca065f4c8a9e3662ab75b8c88edf184c7a0538994f"
+  },
+  {
     "version": "1.5.2",
     "buildNumber": 9,
     "releaseTarget": "both",
@@ -10,9 +26,7 @@
       "Bao gồm các sửa lỗi gửi lại thư và nhận trạng thái xác minh email của bản 1.5.1."
     ],
     "apkFileName": "GStudy-v1.5.2.apk",
-    "downloadUrl": "https://gstudy-online.web.app/updates/",
-    "bytes": 6463755,
-    "sha256": "48db40a236d15e08feb58c83fdf0c39dff54fe1847c5077270da39726892b2cb"
+    "downloadUrl": "https://gstudy-online.web.app/updates/"
   },
   {
     "version": "1.5.1",
