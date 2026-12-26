@@ -1,6 +1,70 @@
 <!doctype html>
-<html lang="vi"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="refresh" content="0;url=https://gstudy-online.web.app/updates/">
-<title>Tải và cập nhật GStudy</title></head>
-<body><a href="https://gstudy-online.web.app/updates/">Mở trang tải và cập nhật GStudy</a></body></html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <script src="theme.js"></script>
+  <title>Tải và cập nhật GStudy cho Android</title>
+  <meta name="description" content="Tải APK GStudy mới nhất, xem các thay đổi, hướng dẫn cài đặt Android hoặc mở GStudy trên web.">
+  <link rel="icon" href="branding/drawable-nodpi/gstudy.png">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="portal.css">
+  <script type="module" src="portal.js"></script>
+</head>
+<body>
+  <header><div class="wrap bar">
+    <a class="brand" href="https://gstudy-online.web.app/"><span class="brand-mark" aria-hidden="true"></span>GStudy</a>
+    <div class="actions">
+      <a href="#guide" class="guide-link">Hướng dẫn cài đặt</a>
+      <span class="divider"></span>
+      <a class="account-link" href="https://github.com/Hoangbui000/gstudy-updates/releases">GitHub</a>
+    </div>
+  </div></header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="intro">
+        <div class="current"><i></i>Phiên bản mới nhất</div>
+        <h1>GStudy <span id="version"></span></h1>
+        <p id="info">Tải và cập nhật cho Android</p>
+        <div class="actions">
+          <a class="button primary" id="download" href="https://github.com/Hoangbui000/gstudy-updates/releases/latest">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></svg>
+            <span>Tải APK Android</span>
+          </a>
+          <a class="button" href="https://gstudy-online.web.app/"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#globe"/></svg>Mở bản web</a>
+        </div>
+        <p id="status" role="status">Tải từ GitHub Releases · Không cần đăng nhập</p>
+      </div>
+      <div class="hero-mark" aria-hidden="true"></div>
+    </section>
+    <div class="columns">
+      <section id="changes">
+        <h2>Có gì mới?</h2>
+        <ul id="notes"></ul>
+        <details>
+          <summary>Lịch sử phiên bản</summary>
+          <div id="history"></div>
+        </details>
+        <details>
+          <summary>Thông tin tệp APK</summary>
+          <p id="filename"></p>
+          <p>Mã kiểm tra SHA-256</p>
+          <code id="hash"></code>
+          <button class="account-link" id="copy" disabled>Sao chép mã</button>
+        </details>
+      </section>
+      <section id="guide">
+        <h2>Hướng dẫn cài đặt</h2>
+        <ol>
+          <li><h3>Tải APK Android</h3><p>Nhấn <b>Tải APK Android</b> trên trang này. Nếu phiên bản cũ yêu cầu đăng nhập để cập nhật, bạn có thể tải trực tiếp tại đây.</p></li>
+          <li><h3>Mở trình cài đặt</h3><p>Chọn <b>Cài đặt bản cập nhật</b> trong GStudy hoặc mở APK trong thư mục Tải xuống nếu dùng trình duyệt. Nếu được hỏi, chỉ cấp quyền cài đặt cho ứng dụng bạn đang dùng và tắt lại sau khi cài.</p></li>
+          <li><h3>Chọn Cài đặt hoặc Cập nhật</h3><p>Nếu đã có GStudy, hãy cài đè để giữ thư viện trên máy. Đừng gỡ ứng dụng khi còn bài chưa đồng bộ.</p></li>
+        </ol>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

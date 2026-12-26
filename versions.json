@@ -11,7 +11,7 @@
       "Tùy chọn tải AI thử nghiệm để tóm tắt và hỏi đáp trên thiết bị. Gói AI khoảng 502 MB, có thể xóa riêng."
     ],
     "apkFileName": "GStudy-v1.7.0.apk",
-    "downloadUrl": "https://gstudy-online.web.app/updates/",
+    "downloadUrl": "https://github.com/Hoangbui000/gstudy-updates/releases/download/v1.7.0/GStudy-v1.7.0.apk",
     "bytes": 7618203,
     "sha256": "97164880dbc5b89d3326defa2da775e071470a84c3d1be1019283bf1173646e5"
   },
@@ -27,7 +27,7 @@
       "Theo dõi kết nối và số tài liệu đang chờ đồng bộ ngay dưới thanh điều hướng."
     ],
     "apkFileName": "GStudy-v1.6.0.apk",
-    "downloadUrl": "https://gstudy-online.web.app/updates/"
+    "downloadUrl": "https://hoangbui000.github.io/gstudy-updates/"
   },
   {
     "version": "1.5.2",
@@ -40,7 +40,7 @@
       "Bao gồm các sửa lỗi gửi lại thư và nhận trạng thái xác minh email của bản 1.5.1."
     ],
     "apkFileName": "GStudy-v1.5.2.apk",
-    "downloadUrl": "https://gstudy-online.web.app/updates/"
+    "downloadUrl": "https://hoangbui000.github.io/gstudy-updates/"
   },
   {
     "version": "1.5.1",
@@ -54,7 +54,7 @@
       "Giữ địa chỉ email khi chuyển giữa đăng nhập, đăng ký và quên mật khẩu."
     ],
     "apkFileName": "GStudy-v1.5.1.apk",
-    "downloadUrl": "https://gstudy-online.web.app/updates/"
+    "downloadUrl": "https://hoangbui000.github.io/gstudy-updates/"
   },
   {
     "version": "1.5.0",
@@ -68,7 +68,7 @@
       "Các công cụ học tập, hồ sơ và trang tải dùng chung phong cách mới trên Android và web."
     ],
     "apkFileName": "GStudy-v1.5.0.apk",
-    "downloadUrl": "https://gstudy-online.web.app/updates/"
+    "downloadUrl": "https://hoangbui000.github.io/gstudy-updates/"
   },
   {
     "version": "1.4.0",
@@ -82,7 +82,7 @@
       "Tải ngay trong ứng dụng Android, theo dõi tiến độ và xác nhận cài đặt sau khi GStudy kiểm tra tệp."
     ],
     "apkFileName": "GStudy-v1.4.0.apk",
-    "downloadUrl": "https://gstudy-online.web.app/updates/"
+    "downloadUrl": "https://hoangbui000.github.io/gstudy-updates/"
   },
   {
     "version": "1.3.1",
@@ -96,7 +96,7 @@
       "Xem hướng dẫn cài đặt và lịch sử thay đổi của từng phiên bản."
     ],
     "apkFileName": "GStudy-v1.3.1.apk",
-    "downloadUrl": "https://gstudy-online.web.app/updates/"
+    "downloadUrl": "https://hoangbui000.github.io/gstudy-updates/"
   },
   {
     "version": "1.3.0",

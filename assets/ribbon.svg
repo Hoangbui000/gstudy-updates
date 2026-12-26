@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 300" fill="none">
+  <defs>
+    <linearGradient id="silk" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#83d8dd" stop-opacity="0"/>
+      <stop offset=".48" stop-color="#bef7f3"/>
+      <stop offset=".85" stop-color="#fbe2e3"/>
+      <stop offset="1" stop-color="#ffbcbe"/>
+    </linearGradient>
+    <path id="thread" d="M330 326C680 329 630 106 934 155S1132 50 1262-12"/>
+    <path id="star" d="M0-12Q1-1 10 0Q1 1 0 12Q-1 1-10 0Q-1-1 0-12Z" fill="#fce7df"/>
+  </defs>
+  <path d="M356 316C734 338 583 12 965 127S1123 46 1270-23C1198 221 1040 240 900 197S604 368 356 316Z" fill="url(#silk)" opacity=".09"/>
+  <g stroke="url(#silk)" opacity=".46">
+    <use href="#thread"/>
+    <use href="#thread" y="9" opacity=".6"/>
+    <use href="#thread" y="18" opacity=".4"/>
+    <use href="#thread" y="27" opacity=".25"/>
+    <path d="M351 328C736 312 656 164 939 206S1207 43 1207-22"/>
+    <path d="M530-39C791-21 690 128 952 185S1133 303 1255 303" opacity=".55"/>
+  </g>
+  <use href="#star" x="727" y="98"/>
+  <use href="#star" transform="translate(1073 201) scale(.8)"/>
+  <use href="#star" transform="translate(1093 182) scale(.4)"/>
+  <g fill="#dafffd" opacity=".7">
+    <circle cx="1030" cy="55" r="2.8"/><circle cx="694" cy="119" r="2.5"/>
+    <circle cx="753" cy="214" r="3"/><circle cx="1090" cy="72" r="2"/>
+  </g>
+</svg>

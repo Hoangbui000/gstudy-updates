@@ -1,0 +1,71 @@
+.wrap {max-width: 1088px}
+.guide-link {color: #415965; font-size: 14px; font-weight: 500}
+.guide-link:hover {color: var(--accent)}
+.bar .actions {gap: 16px}
+.bar .account-link {margin: 0}
+.hero a.button {width: fit-content}
+.hero {padding: 40px 5%; min-height: 330px}
+.hero-mark {width: 28%; right: 9%}
+.current {display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; color: #ceedee}
+.intro p {width: auto}
+.current i {width: 9px; height: 9px; border-radius: 50%; background: #95e1d7; box-shadow: 0 0 0 4px #95e1d71c; margin-left: 4px}
+.intro h1 {font-size: clamp(40px, 4.5vw, 58px); margin: 5px 0 2px}
+#info {margin: 8px 0 26px; font-size: 16px}
+#status {margin: 12px 0 0; font-size: 13px; max-width: 440px}
+#status.error {color: #ffcfcb}
+.columns {display: grid; grid-template-columns: 1fr 1fr; gap: 8%; margin: 40px 2% 0}
+h2 {margin-bottom: 20px; font-size: 25px}
+h3 {font-weight: 600; margin-bottom: 5px}
+.columns p, ul, code {color: #495f6c; font-size: 15px; line-height: 1.7}
+ul, ol {padding: 0; margin: 0; list-style: none}
+li {position: relative; padding-left: 30px; margin-bottom: 13px}
+ul li::before {content: ""; position: absolute; left: 3px; top: 5px; width: 6px; height: 12px; border: solid var(--accent); border-width: 0 2px 2px 0; transform: rotate(45deg)}
+#notes {margin-bottom: 25px}
+#guide {scroll-margin-top: 20px}
+ol {counter-reset: steps}
+ol li {padding-left: 48px; margin-bottom: 22px; counter-increment: steps}
+ol li::before {content: counter(steps); position: absolute; left: 0; top: -3px; display: grid; place-items: center; width: 34px; height: 34px; font-weight: 700; background: var(--tint); border-radius: 50%; color: var(--accent)}
+ol li:not(:last-child)::after {content: ""; position: absolute; top: 39px; bottom: -11px; left: 16px; border-left: 2px dotted #b5d7dd}
+details {border-top: 1px solid var(--line)}
+details:last-of-type {border-bottom: 1px solid var(--line)}
+details[open] {padding-bottom: 15px}
+summary {display: flex; justify-content: space-between; align-items: center; padding: 16px 0; cursor: pointer; font-weight: 600}
+summary::-webkit-details-marker {display: none}
+summary::after {content: ""; width: 8px; height: 8px; margin: -5px 6px 0 12px; border: solid var(--accent); border-width: 0 2px 2px 0; transform: rotate(45deg)}
+details[open] summary::after {transform: rotate(225deg); margin-top: 6px}
+#history h3 {font-size: 16px; margin: 12px 0 8px}
+#history li {font-size: 14px; margin-bottom: 7px}
+code {display: block; overflow-wrap: anywhere; font-size: 13px; margin-bottom: 10px}
+@media (max-width: 900px) {
+  .hero {min-height: 280px; padding: 30px 4%}
+  .hero-mark {width: 31%; right: 5%}
+  #status {max-width: 360px}
+  .columns {gap: 5%; margin-inline: 0}
+}
+@media (max-width: 735px) {
+  .hero {display: block; min-height: 0; padding: 26px 5% 22px; background-position: 45% center}
+  .intro h1 {font-size: clamp(28px, 6.3vw, 42px); margin: 8px 0}
+  .hero-mark {width: min(26%, 140px); top: 7px; right: 4%; transform: none}
+  .intro .actions {display: flex; gap: 9px; flex-wrap: wrap; margin: 0}
+  .hero .button {flex: auto; white-space: nowrap; font-size: 14px; padding: 12px 8px}
+  #info {font-size: 14px; margin: 12px 0 20px}
+  #status {max-width: none; width: auto; font-size: 13px; line-height: 1.6}
+  .columns {display: flex; flex-direction: column; gap: 32px; margin: 30px 5px 0}
+  h2 {font-size: 22px; margin-bottom: 16px}
+  .bar .actions {gap: 8px}
+  .guide-link {font-size: 13px}
+  .bar .divider {display: block; margin: 0 4px}
+}
+@media (max-width: 500px) {
+  .bar .guide-link {font-size: 12px}
+  .hero .button {font-size: 13px; gap: 6px}
+  .current {font-size: 12px}
+  #info {font-size: 13px; margin-top: 18px}
+  .hero-mark {width: 90px; right: 3%}
+}
+@media (max-width: 377px) {
+  .bar .guide-link, .bar .divider {display: none}
+  .hero .button {width: 100%}
+  .hero-mark {width: 24%; top: 14px}
+  .intro h1 {font-size: 25px}
+}
