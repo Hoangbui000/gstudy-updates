@@ -1,5 +1,22 @@
 [
   {
+    "version": "1.8.0",
+    "buildNumber": 12,
+    "releaseTarget": "both",
+    "releaseDate": "2026-12-26",
+    "title": "Thư viện môn học và đọc bản quét",
+    "releaseNotes": [
+      "Nếu đang dùng 1.7.0 trở xuống, hãy chọn Trang tải GStudy để tải APK trên GitHub và cài đè một lần. Bản mới tải cập nhật từ GitHub mà không cần đăng nhập.",
+      "Phân loại bài học theo thư mục, màu, thẻ và gộp tối đa 5 nguồn từ các bài có sẵn.",
+      "Đọc chữ tiếng Việt trên ảnh JPG, PNG và trang PDF quét ngay trên thiết bị.",
+      "Khôi phục bài đã chuyển vào thùng rác cùng bản nháp và tệp gốc, hoặc chủ động xóa vĩnh viễn."
+    ],
+    "apkFileName": "GStudy-v1.8.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gstudy-updates/releases/download/v1.8.0/GStudy-v1.8.0.apk",
+    "bytes": 10836884,
+    "sha256": "b20c7889353681446601cb1674edf19ab0281f20aa91a58cb5a1bb94c0b383c3"
+  },
+  {
     "version": "1.7.0",
     "buildNumber": 11,
     "releaseTarget": "both",
