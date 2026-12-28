@@ -1,5 +1,21 @@
 [
   {
+    "version": "1.9.0",
+    "buildNumber": 13,
+    "releaseTarget": "both",
+    "releaseDate": "2026-12-28",
+    "title": "Ôn tập cá nhân",
+    "releaseNotes": [
+      "Xem lại điểm trắc nghiệm và luyện riêng các câu còn sai.",
+      "Theo dõi thời gian, chuỗi ngày học và mức ghi nhớ từng chủ đề trên thiết bị này.",
+      "Xem lịch ôn theo kết quả và đặt giờ nhắc học hằng ngày."
+    ],
+    "apkFileName": "GStudy-v1.9.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gstudy-updates/releases/download/v1.9.0/GStudy-v1.9.0.apk",
+    "bytes": 10847688,
+    "sha256": "ce8347236f23b0a530d6b408a1707117b709b2d73986b2fdd73704395063eeec"
+  },
+  {
     "version": "1.8.0",
     "buildNumber": 12,
     "releaseTarget": "both",

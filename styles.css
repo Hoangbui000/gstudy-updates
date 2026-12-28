@@ -284,6 +284,45 @@ summary {cursor: pointer; color: var(--accent); font-weight: 500}
 .node[aria-pressed="true"] {outline: 2px solid var(--accent)}
 .root {background: var(--accent); color: white}
 .lesson-panel .map-detail {margin-top: 28px; padding: 18px; background: #f5f8f9; border-radius: 14px}
+/* Personal review */
+.review-stats, .review-grid, .week {display: grid; gap: 18px}
+.review-stats {grid-template-columns: repeat(3,1fr); padding: 22px 0; margin-bottom: 20px; border-radius: 19px; background: var(--tint); color: var(--accent); text-align: center; font-size: 14px}
+.review-stats strong {display: block; font-size: 25px; letter-spacing: -.03em}
+.review-stats div + div {border-left: 1px solid #629da74f}
+.review-grid {grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr)}
+.review-grid section {background: var(--panel,#fff); border: 1px solid var(--line); padding: 22px; border-radius: 19px; margin-bottom: 18px}
+.review-grid h2 {font-size: 20px}
+.review-grid .actions {gap: 3px}
+.review-grid .icon-button:disabled {opacity: .3}
+.review-grid p, .review-grid small, .review-grid + small {display: block; color: var(--muted); font-size: 14px; margin-top: 8px}
+.review-grid p + .button {margin-top: 16px}
+.review-grid details {margin-top: 14px; overflow-wrap: anywhere}
+.review-row {display: flex; align-items: center; justify-content: space-between; gap: 14px; padding-top: 14px; margin-top: 14px; border-top: 1px solid var(--line); font-size: 15px}
+.review-row div {overflow-wrap: anywhere}
+.review-row small {font-size: 13px; margin-top: 3px}
+.review-row > strong {color: var(--accent)}
+.attempts {max-height: 420px; overflow: auto}
+.attempts a:hover {color: var(--accent)}
+.week {grid-template-columns: repeat(7,1fr); gap: 6px; margin: 16px 0 22px}
+.week button {font-size: 13px; border-radius: 12px; padding-block: 10px; background: var(--paper)}
+.week button:hover {background: var(--tint)}
+.week b {display: block; margin: 5px 0; font-size: 15px}
+.week [aria-pressed=true] {background: var(--accent); color: var(--paper)}
+@media (max-width: 940px) {
+  .review-grid {display: block}
+}
+@media (max-width: 540px) {
+  .review-stats {font-size: 12px; gap: 0; padding: 14px 0; margin-bottom: 14px}
+  .review-stats strong {font-size: 17px}
+  .review-grid section {padding: 15px 12px; margin-bottom: 14px}
+  .review-grid h2 {font-size: 17px}
+  .week {gap: 3px}
+  .week button, .week b {font-size: clamp(10px, 3.1vw, 14px)}
+  .week button {border-radius: 8px}
+}
+@media (min-width: 741px) and (max-width: 1080px) {
+  .bar nav a {padding-inline: 7px; white-space: nowrap}
+}
 @media (max-height: 800px) and (min-width: 950px) {
   .bar {height: 70px}
   main {padding-top: 25px}
@@ -306,7 +345,7 @@ summary {cursor: pointer; color: var(--accent); font-weight: 500}
   .doc-name h3 {font-size: 14.5px}
   .tabs button {padding-inline: 12px}
 }
-@media (min-width: 741px) and (max-width: 862px) {
+@media (min-width: 741px) and (max-width: 970px) {
   nav a .icon {display: none}
 }
 @media (max-width: 970px) {
