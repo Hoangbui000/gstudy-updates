@@ -1,5 +1,21 @@
 [
   {
+    "version": "1.9.1",
+    "buildNumber": 14,
+    "releaseTarget": "both",
+    "releaseDate": "2026-12-29",
+    "title": "Hỏi đáp có dẫn chứng",
+    "releaseNotes": [
+      "Tìm câu trả lời bằng tiếng Việt có dấu hoặc không dấu, kể cả khi đáp án chỉ dài vài từ.",
+      "Xem nguyên câu từ tài liệu và nhấn tên nguồn để mở đúng đoạn được tô sáng.",
+      "AI cục bộ báo khi chưa đủ bằng chứng hoặc không đối chiếu được câu trả lời với tài liệu."
+    ],
+    "apkFileName": "GStudy-v1.9.1.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gstudy-updates/releases/download/v1.9.1/GStudy-v1.9.1.apk",
+    "bytes": 10830016,
+    "sha256": "326dfde2b55ca55ae870f4fa5fe911c558717781a151121f0319945e84130cf3"
+  },
+  {
     "version": "1.9.0",
     "buildNumber": 13,
     "releaseTarget": "both",
