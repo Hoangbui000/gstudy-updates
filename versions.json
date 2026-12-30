@@ -1,5 +1,21 @@
 [
   {
+    "version": "2.2.0",
+    "buildNumber": 15,
+    "releaseTarget": "both",
+    "releaseDate": "2026-12-30",
+    "title": "Kế hoạch học tập và thi thử",
+    "releaseNotes": [
+      "Trong Ôn tập, đặt mục tiêu, ngày thi và thời gian mỗi ngày. Xem trước lịch, học bài hôm nay và tự chia lại phần còn thiếu.",
+      "Bật đồng bộ tiến độ trên từng thiết bị đã đăng nhập và xác minh để gộp kế hoạch, lượt làm bài và lịch ôn khi có mạng.",
+      "Thi thử có hẹn giờ từ nhiều tài liệu, xem câu sai theo bài, mở dẫn chứng và chọn câu cần ôn. Báo câu mơ hồ hoặc nhận dạng sai để tạm loại khỏi điểm và lịch ôn."
+    ],
+    "apkFileName": "GStudy-v2.2.0.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gstudy-updates/releases/download/v2.2.0/GStudy-v2.2.0.apk",
+    "bytes": 10843324,
+    "sha256": "cd5f2a553cedb13e00efaa4f622276960b4786df682dd4f3784c290a3bd8659f"
+  },
+  {
     "version": "1.9.1",
     "buildNumber": 14,
     "releaseTarget": "both",

@@ -287,6 +287,39 @@ summary {cursor: pointer; color: var(--accent); font-weight: 500}
 .root {background: var(--accent); color: white}
 .lesson-panel .map-detail {margin-top: 28px; padding: 18px; background: #f5f8f9; border-radius: 14px}
 /* Personal review */
+.planner, .feedback, #paper fieldset, #setup fieldset {
+  border: 1px solid var(--line); border-radius: 18px; padding: 20px; margin: 0 0 18px;
+  background: var(--panel,#fff); min-width: 0; overflow-wrap: anywhere;
+}
+.planner .section-head, .session-head {gap: 12px; flex-wrap: wrap}
+.planner p, .planner small, #forecast p {display: block; margin-top: 8px; font-size: 14px; color: var(--muted)}
+.planner .review-row > strong {white-space: nowrap}
+.planner .study-tools, .answer-row .study-tools {margin: 16px 0 0}
+.planner details, #start-day, #setup input:not([type=checkbox]) {margin-top: 12px}
+#setup input[type=date] {max-width: 100%; min-height: 46px}
+#setup fieldset {max-height: 225px; overflow: auto; padding: 8px 14px; border-radius: 12px}
+#setup label, #setup legend {font-size: 14px}
+.setup-fields {display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0,1fr); gap: 12px; margin: 16px 0}
+.forecast {display: flex; gap: 4px; font-size: 12px; flex-wrap: wrap}
+.forecast span {flex: 1; padding: 6px 2px; text-align: center; background: var(--tint); border-radius: 8px}
+.forecast b {display: block; color: var(--accent)}
+.planner .shortage, #forecast .shortage {border-left: 3px solid #ce923d; padding-left: 12px; margin: 14px 0; color: var(--ink)}
+.session {max-width: 780px; margin: auto}
+.session-head {display: flex; align-items: center; position: sticky; top: 0; padding: 14px 0; background: var(--paper); z-index: 1}
+.session-head h1 {margin-right: auto}
+#countdown, .session-score {font-size: 20px; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums}
+#paper legend {padding-inline: 6px; font-weight: 600; max-width: 100%}
+#paper .option {cursor: pointer; overflow-wrap: anywhere}
+#paper input {width: 18px; height: 18px; accent-color: var(--accent); flex: none}
+#paper .option:has(:checked) {background: var(--tint); border-color: var(--accent)}
+.answer-row {border-top: 1px solid var(--line); margin-top: 18px; padding-top: 18px}
+.answer-row .icon {display: inline-block; vertical-align: middle}
+.answer-row p {margin: 8px 0}
+@media(max-width: 540px) {
+  .planner, .feedback, #paper fieldset {padding: 15px 12px}
+  .session-head h1 {font-size: 19px}
+  .setup-fields {grid-template-columns: minmax(0,1fr)}
+}
 .review-stats, .review-grid, .week {display: grid; gap: 18px}
 .review-stats {grid-template-columns: repeat(3,1fr); padding: 22px 0; margin-bottom: 20px; border-radius: 19px; background: var(--tint); color: var(--accent); text-align: center; font-size: 14px}
 .review-stats strong {display: block; font-size: 25px; letter-spacing: -.03em}
