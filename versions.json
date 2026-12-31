@@ -1,5 +1,19 @@
 [
   {
+    "version": "2.2.1",
+    "buildNumber": 16,
+    "releaseTarget": "both",
+    "releaseDate": "2027-01-01",
+    "title": "Logo GStudy mới",
+    "releaseNotes": [
+      "GStudy dùng logo mới đồng bộ với các ứng dụng G trên Android, trang chủ, hồ sơ mặc định và trang tải."
+    ],
+    "apkFileName": "GStudy-v2.2.1.apk",
+    "downloadUrl": "https://github.com/Hoangbui000/gstudy-updates/releases/download/v2.2.1/GStudy-v2.2.1.apk",
+    "bytes": 11271316,
+    "sha256": "eb68a783d5e7070344fd9a3e70438e06de0feb0ad79d1a0ed6fcfafef9bd4591"
+  },
+  {
     "version": "2.2.0",
     "buildNumber": 15,
     "releaseTarget": "both",
