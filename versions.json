@@ -1,5 +1,19 @@
 [
   {
+    "version": "2.2.2",
+    "buildNumber": 17,
+    "releaseTarget": "android",
+    "releaseDate": "2027-01-01",
+    "releaseNotes": [
+      "Các bản cập nhật tiếp theo được tải qua GZone. Đăng nhập và liên kết thiết bị một lần với tài khoản đã được quản trị chính cấp quyền cập nhật GStudy."
+    ],
+    "downloadUrl": "https://github.com/Hoangbui000/gstudy-updates/releases/download/v2.2.2/GStudy-v2.2.2.apk",
+    "sha256": "886e16a8b0be7d011efa7805a9a8027e4e2d0e5f3ca456edf864c155b6dccd10",
+    "apkFileName": "GStudy-v2.2.2.apk",
+    "title": "GStudy 2.2.2 — Cập nhật qua GZone",
+    "bytes": 11565964
+  },
+  {
     "version": "2.2.1",
     "buildNumber": 16,
     "releaseTarget": "both",
